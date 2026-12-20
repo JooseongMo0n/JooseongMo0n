@@ -2,7 +2,7 @@
 
 서울과학기술대학교 컴퓨터공학과(2027.02. 졸업 예정) · 한국디자인경영연구소 R&D
 
-LLM을 제품과 업무 자동화에 적용하고, 기획에서 배포·운영까지 담당하는 개발자이다.
+안녕하세요. 다양한 분야에서 종사하는 분들과 협업하는 것을 즐거워하는 개발자입니다.
 
 *I build products and work automation tools with LLMs, and I handle them from planning to deployment and operation.*
 
@@ -26,7 +26,7 @@ LLM을 제품과 업무 자동화에 적용하고, 기획에서 배포·운영�
 
 - 언어: Python, TypeScript, JavaScript
 - 프레임워크: FastAPI, Express, Next.js, React, Vue
-- 데이터베이스·ORM: PostgreSQL(Supabase), Prisma
+- 데이터베이스·ORM: MySQL, PostgreSQL(Supabase), Prisma
 - LLM: Claude API, Gemini, LLM eval
 - 인프라·CI: Docker, GCP Cloud Run, AWS EC2, GitHub Actions
 
