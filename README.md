@@ -9,7 +9,7 @@ LLM을 제품과 업무 자동화에 적용하고, 기획에서 배포·운영�
 #### 1. 주요 프로젝트
 
 - [DTartup](https://github.com/JooseongMo0n/dtartup-showcase): 예비창업자용 AI 창업 워크스페이스 및 AI 멘토 개발(CEO·개발 총괄)
-  - Next.js 16 · FastAPI · Supabase(PostgreSQL) · Claude · Cloud Run | 커밋 1,832건(본인 99.7%, 2026.10. 기준) · pytest 테스트 964개 · LLM eval 케이스 38건 · [app.dtartup.com](https://app.dtartup.com)
+  - Next.js 16 · FastAPI · Supabase(PostgreSQL) · Claude · Cloud Run | 커밋 1,832건(본인 99.7%, 2026.10. 기준) · pytest 테스트 964개 · LLM eval 케이스 38건 · 사용자 30명 · [www.dtartup.com](https://www.dtartup.com)
 - [brand-diagnosis-pipeline](https://github.com/JooseongMo0n/brand-diagnosis-pipeline): 소상공인 브랜드 진단 보고서 자동 발간 파이프라인
   - 102문항·17개 차원 자동 채점 → LLM 서술 생성 → PDF/Word 조판 | 50개 업체 보고서를 동일 기준으로 발간
 - [art-admission-platform](https://github.com/JooseongMo0n/art-admission-platform): 미대 입시 AI 합격 예측 및 컨설팅 매칭 플랫폼 개발(프리랜서)
