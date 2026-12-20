@@ -25,10 +25,10 @@
 #### 3. 기술
 
 - 언어: Python, TypeScript, JavaScript
-- 프레임워크: FastAPI, Express, Next.js, React, Vue
-- 데이터베이스·ORM: MySQL, PostgreSQL(Supabase), Prisma
+- 프레임워크: FastAPI, Express, Next.js, React
+- 데이터베이스: MySQL, PostgreSQL(Supabase)
 - LLM: Claude API, Gemini, LLM eval
-- 인프라·CI: Docker, GCP Cloud Run, AWS EC2, GitHub Actions
+- 인프라·CI: Docker, GCP Cloud Run, GitHub Actions
 
 #### 4. 연락처
 
