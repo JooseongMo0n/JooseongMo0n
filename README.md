@@ -30,4 +30,6 @@ LLM을 제품과 업무 자동화에 적용하고, 기획에서 배포·운영�
 - LLM: Claude API, Gemini, LLM eval
 - 인프라·CI: Docker, GCP Cloud Run, AWS EC2, GitHub Actions
 
-<!-- TODO: 연락처(이메일 등) 추가 -->
+### 4. 연락처
+
+- 이메일: jsmoon4738@gmail.com
